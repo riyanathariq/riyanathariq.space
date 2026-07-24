@@ -1,9 +1,12 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { ArrowDown } from "lucide-react";
+import Link from "next/link";
 
 import { AnimatedBackground } from "@/components/shared/animated-background";
 import { SocialLinks } from "@/components/shared/social-links";
+import { Button } from "@/components/ui/button";
 import { profile } from "@/data/profile";
 
 export function HeroSection() {
@@ -51,6 +54,22 @@ export function HeroSection() {
           initial={{ opacity: 0, y: 18 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.24 }}
+          className="mt-10"
+        >
+          <Button
+            size="lg"
+            className="h-11 px-5"
+            render={<Link href="#services" />}
+          >
+            Explore Services
+            <ArrowDown />
+          </Button>
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 18 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.3 }}
           className="mt-10"
         >
           <SocialLinks items={profile.socials} />
