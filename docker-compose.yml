@@ -1,0 +1,12 @@
+services:
+  web:
+    image: ${IMAGE:-ghcr.io/riyanathariq/riyanathariq.space:latest}
+    container_name: riyanathariq-space
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - HOSTNAME=0.0.0.0
+    pull_policy: always
