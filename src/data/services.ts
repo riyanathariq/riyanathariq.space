@@ -6,14 +6,14 @@ import type { Service } from "@/types";
  */
 export const services: Service[] = [
   {
-    id: "portfolio",
-    name: "Portfolio",
-    subdomain: "portfolio.riyanathariq.space",
-    url: "https://portfolio.riyanathariq.space",
+    id: "website-health-score-ai",
+    name: "Website Health Score AI",
+    subdomain: "github.com/riyanathariq/website-health-score-ai",
+    url: "https://github.com/riyanathariq/website-health-score-ai",
     description:
-      "Professional portfolio showcasing my experience, projects, and engineering journey.",
-    cta: "Explore",
-    icon: "portfolio",
+      "AI-powered website analysis tool — paste any URL for health scores, tech detection, architecture estimation, and actionable recommendations.",
+    cta: "View on GitHub",
+    icon: "health",
     status: "live",
     accent: "from-sky-500/20 via-transparent to-transparent",
   },
@@ -26,7 +26,7 @@ export const services: Service[] = [
       "A collection of developer tools, utilities, and web applications that I build and maintain.",
     cta: "Open Tools",
     icon: "tools",
-    status: "live",
+    status: "coming-soon",
     accent: "from-emerald-500/20 via-transparent to-transparent",
   },
 ];

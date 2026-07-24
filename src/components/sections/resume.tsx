@@ -12,7 +12,7 @@ import { profile } from "@/data/profile";
 import { services } from "@/data/services";
 
 export function ResumeSection() {
-  const portfolio = services.find((s) => s.id === "portfolio");
+  const featured = services.find((s) => s.id === "website-health-score-ai");
 
   return (
     <section id="resume" className="scroll-mt-24 py-20 sm:py-28">
@@ -104,19 +104,19 @@ export function ResumeSection() {
                     <Download />
                     Download CV
                   </Button>
-                  {portfolio ? (
+                  {featured ? (
                     <Button
                       variant="outline"
                       className="w-full"
                       render={
                         <Link
-                          href={portfolio.url}
+                          href={featured.url}
                           target="_blank"
                           rel="noopener noreferrer"
                         />
                       }
                     >
-                      View Portfolio
+                      View Health Score AI
                       <ArrowUpRight />
                     </Button>
                   ) : null}

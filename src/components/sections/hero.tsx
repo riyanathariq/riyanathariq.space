@@ -11,7 +11,7 @@ import { profile } from "@/data/profile";
 import { services } from "@/data/services";
 
 export function HeroSection() {
-  const portfolio = services.find((s) => s.id === "portfolio");
+  const featured = services.find((s) => s.id === "website-health-score-ai");
   const tools = services.find((s) => s.id === "tools");
 
   return (
@@ -60,19 +60,19 @@ export function HeroSection() {
           transition={{ duration: 0.6, delay: 0.24 }}
           className="mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center"
         >
-          {portfolio ? (
+          {featured ? (
             <Button
               size="lg"
               className="h-11 px-5"
               render={
                 <Link
-                  href={portfolio.url}
+                  href={featured.url}
                   target="_blank"
                   rel="noopener noreferrer"
                 />
               }
             >
-              Explore Portfolio
+              Explore Health Score AI
               <ArrowUpRight />
             </Button>
           ) : null}

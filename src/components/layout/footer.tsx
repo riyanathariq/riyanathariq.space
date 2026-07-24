@@ -23,7 +23,7 @@ export function Footer() {
           </div>
           <p className="max-w-sm text-sm leading-relaxed text-muted-foreground">
             Official website of Muhammad Riyan Athariq (Riyan Athariq /
-            riyanathariq) — personal engineering ecosystem for portfolio, tools,
+            riyanathariq) — personal engineering ecosystem for projects, tools,
             and future products.
           </p>
           <SocialLinks items={profile.socials} size="sm" />

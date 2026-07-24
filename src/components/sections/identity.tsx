@@ -13,7 +13,7 @@ export function IdentitySection() {
           <SectionHeading
             eyebrow="Identity"
             title={`About ${seo.primaryName}`}
-            description={`${seo.primaryName}, also known as ${seo.shortName}, Riyan, riyanathariq, and riyanathrq, is a Backend Engineer based in ${profile.location}. This website — ${siteConfig.url.replace("https://", "")} — is the official personal site for his portfolio, tools, and engineering work.`}
+            description={`${seo.primaryName}, also known as ${seo.shortName}, Riyan, riyanathariq, and riyanathrq, is a Backend Engineer based in ${profile.location}. This website — ${siteConfig.url.replace("https://", "")} — is the official personal site for his projects, tools, and engineering work.`}
           />
         </FadeIn>
 

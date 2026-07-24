@@ -56,7 +56,7 @@ export interface Service {
   url: string;
   description: string;
   cta: string;
-  icon: "portfolio" | "tools" | "blog" | "labs" | "api" | "status";
+  icon: "health" | "tools" | "blog" | "labs" | "api" | "status";
   status: "live" | "coming-soon";
   accent: string;
 }

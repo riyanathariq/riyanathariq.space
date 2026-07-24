@@ -16,7 +16,7 @@ export const seo = {
   ],
   title: "Muhammad Riyan Athariq (Riyan) — Backend Engineer | riyanathariq",
   description:
-    "Muhammad Riyan Athariq (Riyan Athariq / riyanathariq / riyanathrq) — Backend Engineer in Surabaya. Official site for portfolio, tools, and engineering work in Go, microservices, gRPC, and cloud systems.",
+    "Muhammad Riyan Athariq (Riyan Athariq / riyanathariq / riyanathrq) — Backend Engineer in Surabaya. Official site for projects like Website Health Score AI, tools, and engineering work in Go, microservices, gRPC, and cloud systems.",
   keywords: [
     "Muhammad Riyan Athariq",
     "Riyan Athariq",

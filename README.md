@@ -1,6 +1,6 @@
 # riyanathariq.space
 
-Personal engineering homepage for **Muhammad Riyan Athariq** — the hub for portfolio, tools, and future subdomain products.
+Personal engineering homepage for **Muhammad Riyan Athariq** — the hub for projects, tools, and future subdomain products.
 
 **Live domain:** https://riyanathariq.space
 
@@ -144,7 +144,6 @@ Nginx reverse proxy example is in `deploy/nginx.conf` (proxy → `127.0.0.1:3000
 | Host | Type | Value |
 |------|------|--------|
 | `@` / `riyanathariq.space` | A | VPS public IP |
-| `portfolio` | A / CNAME | portfolio target |
 | `tools` | A / CNAME | tools target |
 
 ## Scripts

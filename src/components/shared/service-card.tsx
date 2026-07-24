@@ -3,12 +3,12 @@
 import { motion } from "framer-motion";
 import {
   ArrowUpRight,
-  BriefcaseBusiness,
   Wrench,
   BookOpen,
   FlaskConical,
   Server,
   Activity,
+  HeartPulse,
 } from "lucide-react";
 import Link from "next/link";
 
@@ -26,7 +26,7 @@ import { cn } from "@/lib/utils";
 import type { Service } from "@/types";
 
 const iconMap = {
-  portfolio: BriefcaseBusiness,
+  health: HeartPulse,
   tools: Wrench,
   blog: BookOpen,
   labs: FlaskConical,
