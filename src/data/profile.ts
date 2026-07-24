@@ -32,7 +32,8 @@ export const profile: Profile = {
     {
       platform: "email",
       label: "Email",
-      href: "mailto:riiyanathrq@gmail.com",
+      // Anchor instead of mailto — Cloudflare email obfuscation breaks mailto crawls
+      href: "#contact",
     },
   ],
 };

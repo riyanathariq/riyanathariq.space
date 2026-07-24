@@ -21,12 +21,9 @@ export function ContactSection() {
             <CardContent className="grid gap-6 p-6 sm:grid-cols-3 sm:p-8">
               <div className="space-y-2">
                 <p className="text-sm text-muted-foreground">Email</p>
-                <a
-                  href={`mailto:${profile.email}`}
-                  className="text-base font-medium tracking-tight break-all transition-colors hover:text-sky-300"
-                >
+                <p className="text-base font-medium tracking-tight break-all select-all">
                   {profile.email}
-                </a>
+                </p>
               </div>
               <div className="space-y-2">
                 <p className="text-sm text-muted-foreground">Phone</p>

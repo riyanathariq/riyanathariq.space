@@ -89,19 +89,25 @@ export function ServiceCard({ service, index = 0 }: ServiceCardProps) {
           </CardDescription>
         </CardContent>
         <CardFooter className="relative mt-auto">
-          <Button
-            className="w-full sm:w-auto"
-            render={
-              <Link
-                href={service.url}
-                target="_blank"
-                rel="noopener noreferrer"
-              />
-            }
-          >
-            {service.cta}
-            <ArrowUpRight className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-          </Button>
+          {service.status === "live" ? (
+            <Button
+              className="w-full sm:w-auto"
+              render={
+                <Link
+                  href={service.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                />
+              }
+            >
+              {service.cta}
+              <ArrowUpRight className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+            </Button>
+          ) : (
+            <Button className="w-full sm:w-auto" disabled>
+              Coming Soon
+            </Button>
+          )}
         </CardFooter>
       </Card>
     </motion.div>

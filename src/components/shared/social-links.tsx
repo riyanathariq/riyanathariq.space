@@ -51,9 +51,9 @@ export function SocialLinks({
             render={
               <Link
                 href={item.href}
-                target={item.platform === "email" ? undefined : "_blank"}
+                target={item.href.startsWith("#") ? undefined : "_blank"}
                 rel={
-                  item.platform === "email" ? undefined : "noopener noreferrer"
+                  item.href.startsWith("#") ? undefined : "noopener noreferrer"
                 }
                 aria-label={item.label}
               />

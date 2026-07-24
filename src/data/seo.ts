@@ -14,9 +14,10 @@ export const seo = {
     "M. Riyan Athariq",
     "Muhamad Riyan Athariq",
   ],
-  title: "Muhammad Riyan Athariq (Riyan) — Backend Engineer | riyanathariq",
+  // Keep under 60 chars for SERP display
+  title: "Riyan Athariq — Backend Engineer",
   description:
-    "Muhammad Riyan Athariq (Riyan Athariq / riyanathariq / riyanathrq) — Backend Engineer in Surabaya. Official site for projects like Website Health Score AI, tools, and engineering work in Go, microservices, gRPC, and cloud systems.",
+    "Muhammad Riyan Athariq (Riyan / riyanathariq) — Backend Engineer in Surabaya. Go, microservices, gRPC, cloud systems, and products like Website Health Score AI.",
   keywords: [
     "Muhammad Riyan Athariq",
     "Riyan Athariq",
