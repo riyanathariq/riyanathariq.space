@@ -1,12 +1,13 @@
 import type { NavItem, SiteConfig } from "@/types";
 
+import { seo } from "@/data/seo";
+
 export const siteConfig: SiteConfig = {
-  name: "Muhammad Riyan Athariq",
+  name: seo.primaryName,
   url: "https://riyanathariq.space",
-  description:
-    "Backend Engineer in Surabaya building scalable microservices, gRPC APIs, and cloud-native systems for fintech and high-traffic platforms.",
+  description: seo.description,
   locale: "en_US",
-  author: "Muhammad Riyan Athariq",
+  author: seo.primaryName,
   builtWith: ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui", "Framer Motion"],
 };
 

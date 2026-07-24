@@ -27,14 +27,14 @@ export function HeroSection() {
           Personal Engineering Ecosystem
         </motion.p>
 
-        <motion.h1
+        <motion.p
           initial={{ opacity: 0, y: 18 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.05 }}
           className="max-w-4xl text-4xl font-semibold tracking-tight text-balance sm:text-6xl lg:text-7xl"
         >
           {profile.name}
-        </motion.h1>
+        </motion.p>
 
         <motion.p
           initial={{ opacity: 0, y: 18 }}

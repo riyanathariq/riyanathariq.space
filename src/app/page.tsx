@@ -1,38 +1,14 @@
 import { AboutSection } from "@/components/sections/about";
 import { ContactSection } from "@/components/sections/contact";
 import { HeroSection } from "@/components/sections/hero";
+import { IdentitySection } from "@/components/sections/identity";
 import { ResumeSection } from "@/components/sections/resume";
 import { ServicesSection } from "@/components/sections/services";
 import { TechStackSection } from "@/components/sections/tech-stack";
-import { profile } from "@/data/profile";
-import { siteConfig } from "@/data/site";
+import { buildJsonLdGraph } from "@/lib/json-ld";
 
 export default function HomePage() {
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    name: siteConfig.name,
-    url: siteConfig.url,
-    jobTitle: profile.title,
-    worksFor: {
-      "@type": "Organization",
-      name: profile.company,
-    },
-    email: profile.email,
-    telephone: profile.phone,
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Surabaya",
-      addressCountry: "ID",
-    },
-    alumniOf: {
-      "@type": "CollegeOrUniversity",
-      name: "Universitas Brawijaya",
-    },
-    sameAs: profile.socials
-      .filter((s) => s.platform !== "email")
-      .map((s) => s.href),
-  };
+  const jsonLd = buildJsonLdGraph();
 
   return (
     <>
@@ -40,7 +16,12 @@ export default function HomePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
+      <h1 className="sr-only">
+        Muhammad Riyan Athariq — also known as Riyan Athariq, Riyan,
+        riyanathariq, and riyanathrq — Backend Engineer
+      </h1>
       <HeroSection />
+      <IdentitySection />
       <AboutSection />
       <TechStackSection />
       <ServicesSection />

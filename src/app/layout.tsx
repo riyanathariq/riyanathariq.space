@@ -5,6 +5,7 @@ import { Footer } from "@/components/layout/footer";
 import { Navbar } from "@/components/layout/navbar";
 import { ThemeProvider } from "@/components/providers/theme-provider";
 import { TooltipProvider } from "@/components/ui/tooltip";
+import { seo } from "@/data/seo";
 import { siteConfig } from "@/data/site";
 
 import "./globals.css";
@@ -22,38 +23,34 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: `${siteConfig.name} — Backend Engineer`,
-    template: `%s · ${siteConfig.name}`,
+    default: seo.title,
+    template: `%s · ${seo.primaryName}`,
   },
-  description: siteConfig.description,
-  keywords: [
-    "Muhammad Riyan Athariq",
-    "Backend Engineer",
-    "Go",
-    "TypeScript",
-    "System Design",
-    "APIs",
-    "Developer Tools",
-    "riyanathariq.space",
-  ],
-  authors: [{ name: siteConfig.author, url: siteConfig.url }],
-  creator: siteConfig.author,
-  publisher: siteConfig.author,
+  description: seo.description,
+  applicationName: "riyanathariq.space",
+  keywords: [...seo.keywords],
+  authors: [{ name: seo.primaryName, url: siteConfig.url }],
+  creator: seo.primaryName,
+  publisher: seo.primaryName,
+  category: "technology",
   alternates: {
     canonical: siteConfig.url,
   },
   openGraph: {
-    type: "website",
+    type: "profile",
     locale: siteConfig.locale,
     url: siteConfig.url,
-    title: `${siteConfig.name} — Backend Engineer`,
-    description: siteConfig.description,
+    title: seo.title,
+    description: seo.description,
     siteName: "riyanathariq.space",
+    firstName: "Riyan",
+    lastName: "Athariq",
+    username: "riyanathariq",
   },
   twitter: {
     card: "summary_large_image",
-    title: `${siteConfig.name} — Backend Engineer`,
-    description: siteConfig.description,
+    title: seo.title,
+    description: seo.description,
     creator: "@riyanathariq",
   },
   robots: {
@@ -66,6 +63,13 @@ export const metadata: Metadata = {
       "max-snippet": -1,
       "max-video-preview": -1,
     },
+  },
+  verification: {
+    // Paste Google Search Console code here after you verify the property
+    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || undefined,
+  },
+  other: {
+    "profile:username": "riyanathariq",
   },
 };
 

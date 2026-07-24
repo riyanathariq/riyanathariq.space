@@ -22,8 +22,9 @@ export function Footer() {
             </span>
           </div>
           <p className="max-w-sm text-sm leading-relaxed text-muted-foreground">
-            Personal engineering ecosystem — portfolio, tools, and future
-            products under one domain.
+            Official website of Muhammad Riyan Athariq (Riyan Athariq /
+            riyanathariq) — personal engineering ecosystem for portfolio, tools,
+            and future products.
           </p>
           <SocialLinks items={profile.socials} size="sm" />
         </div>
@@ -71,7 +72,11 @@ export function Footer() {
 
       <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-6 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between sm:px-6">
         <p>
-          © {year} {siteConfig.author}. All rights reserved.
+          © {year} {siteConfig.author} (Riyan · riyanathariq · riyanathrq). All
+          rights reserved.
+        </p>
+        <p className="text-pretty">
+          Built with {siteConfig.builtWith.join(" · ")}
         </p>
       </div>
     </footer>

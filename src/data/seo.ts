@@ -1,0 +1,33 @@
+export const seo = {
+  primaryName: "Muhammad Riyan Athariq",
+  shortName: "Riyan Athariq",
+  handle: "riyanathariq",
+  emailHandle: "riiyanathrq",
+  alternateNames: [
+    "Muhammad Riyan Athariq",
+    "Riyan Athariq",
+    "Riyan",
+    "riyan athariq",
+    "riyanathariq",
+    "riyanathrq",
+    "riiyanathrq",
+    "M. Riyan Athariq",
+    "Muhamad Riyan Athariq",
+  ],
+  title: "Muhammad Riyan Athariq (Riyan) — Backend Engineer | riyanathariq",
+  description:
+    "Muhammad Riyan Athariq (Riyan Athariq / riyanathariq / riyanathrq) — Backend Engineer in Surabaya. Official site for portfolio, tools, and engineering work in Go, microservices, gRPC, and cloud systems.",
+  keywords: [
+    "Muhammad Riyan Athariq",
+    "Riyan Athariq",
+    "Riyan",
+    "riyan athariq",
+    "riyanathariq",
+    "riyanathrq",
+    "riiyanathrq",
+    "Backend Engineer",
+    "Backend Engineer Surabaya",
+    "Golang Engineer Indonesia",
+    "riyanathariq.space",
+  ],
+} as const;
