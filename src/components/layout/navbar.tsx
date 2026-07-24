@@ -6,7 +6,6 @@ import { useState } from "react";
 
 import { Button } from "@/components/ui/button";
 import { navItems } from "@/data/site";
-import { profile } from "@/data/profile";
 import { cn } from "@/lib/utils";
 
 export function Navbar() {
@@ -36,25 +35,16 @@ export function Navbar() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-2">
-          <Button
-            size="sm"
-            className="hidden sm:inline-flex"
-            render={<Link href={profile.cvUrl} target="_blank" />}
-          >
-            Download CV
-          </Button>
-          <Button
-            variant="ghost"
-            size="icon"
-            className="md:hidden"
-            onClick={() => setOpen((v) => !v)}
-            aria-label={open ? "Close menu" : "Open menu"}
-            aria-expanded={open}
-          >
-            {open ? <X /> : <Menu />}
-          </Button>
-        </div>
+        <Button
+          variant="ghost"
+          size="icon"
+          className="md:hidden"
+          onClick={() => setOpen((v) => !v)}
+          aria-label={open ? "Close menu" : "Open menu"}
+          aria-expanded={open}
+        >
+          {open ? <X /> : <Menu />}
+        </Button>
       </div>
 
       <div
@@ -74,12 +64,6 @@ export function Navbar() {
               {item.label}
             </Link>
           ))}
-          <Button
-            className="mt-2"
-            render={<Link href={profile.cvUrl} target="_blank" />}
-          >
-            Download CV
-          </Button>
         </nav>
       </div>
     </header>

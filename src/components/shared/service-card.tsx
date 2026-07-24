@@ -44,6 +44,7 @@ export function ServiceCard({ service, index = 0 }: ServiceCardProps) {
 
   return (
     <motion.div
+      className="h-full"
       initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-40px" }}
@@ -55,7 +56,7 @@ export function ServiceCard({ service, index = 0 }: ServiceCardProps) {
     >
       <Card
         className={cn(
-          "group relative h-full overflow-hidden border-border/70 bg-card/60 backdrop-blur transition-colors hover:border-foreground/20",
+          "group relative flex h-full flex-col overflow-hidden border-border/70 bg-card/60 backdrop-blur transition-colors hover:border-foreground/20",
         )}
       >
         <div
@@ -82,12 +83,12 @@ export function ServiceCard({ service, index = 0 }: ServiceCardProps) {
             </p>
           </div>
         </CardHeader>
-        <CardContent className="relative">
+        <CardContent className="relative flex-1">
           <CardDescription className="text-sm leading-relaxed text-muted-foreground sm:text-base">
             {service.description}
           </CardDescription>
         </CardContent>
-        <CardFooter className="relative">
+        <CardFooter className="relative mt-auto">
           <Button
             className="w-full sm:w-auto"
             render={

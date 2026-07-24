@@ -13,6 +13,7 @@ export const experiences: Experience[] = [
       "Engineered a creator donation platform covering authentication, transaction workflows, and fund distribution with real-time handling.",
       "Integrated multiple payment gateways to support secure and reliable payment processing.",
       "Optimized relational database schemas and queries to improve performance and scalability.",
+      "Built an internal payment gateway to centralize payment orchestration, settlement, and reconciliation across company's products.",
     ],
   },
   {
@@ -32,7 +33,7 @@ export const experiences: Experience[] = [
   {
     id: "kompas",
     company: "Kompas Gramedia",
-    location: "Yogyakarta, Indonesia",
+    location: "Jakarta, Indonesia",
     role: "Web Developer Intern (Kampus Merdeka)",
     period: "Aug 2021 – Feb 2022",
     highlights: [
@@ -44,7 +45,7 @@ export const experiences: Experience[] = [
   {
     id: "angkasa-pura",
     company: "Angkasa Pura Airports",
-    location: "Banjarmasin, Indonesia",
+    location: "Surabaya, Indonesia",
     role: "IT Staff Intern",
     period: "Jan 2017 – Mar 2017",
     highlights: [

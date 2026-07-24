@@ -1,19 +1,12 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowUpRight, Download } from "lucide-react";
-import Link from "next/link";
 
 import { AnimatedBackground } from "@/components/shared/animated-background";
 import { SocialLinks } from "@/components/shared/social-links";
-import { Button } from "@/components/ui/button";
 import { profile } from "@/data/profile";
-import { services } from "@/data/services";
 
 export function HeroSection() {
-  const featured = services.find((s) => s.id === "website-health-score-ai");
-  const tools = services.find((s) => s.id === "tools");
-
   return (
     <section className="relative isolate overflow-hidden">
       <AnimatedBackground />
@@ -58,56 +51,6 @@ export function HeroSection() {
           initial={{ opacity: 0, y: 18 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.24 }}
-          className="mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center"
-        >
-          {featured ? (
-            <Button
-              size="lg"
-              className="h-11 px-5"
-              render={
-                <Link
-                  href={featured.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                />
-              }
-            >
-              Explore Health Score AI
-              <ArrowUpRight />
-            </Button>
-          ) : null}
-          {tools ? (
-            <Button
-              size="lg"
-              variant="outline"
-              className="h-11 px-5"
-              render={
-                <Link
-                  href={tools.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                />
-              }
-            >
-              Explore Tools
-              <ArrowUpRight />
-            </Button>
-          ) : null}
-          <Button
-            size="lg"
-            variant="secondary"
-            className="h-11 px-5"
-            render={<Link href={profile.cvUrl} target="_blank" />}
-          >
-            <Download />
-            Download CV
-          </Button>
-        </motion.div>
-
-        <motion.div
-          initial={{ opacity: 0, y: 18 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.3 }}
           className="mt-10"
         >
           <SocialLinks items={profile.socials} />
