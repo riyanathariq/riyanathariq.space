@@ -8,11 +8,11 @@ export const services: Service[] = [
   {
     id: "website-health-score-ai",
     name: "Website Health Score AI",
-    subdomain: "github.com/riyanathariq/website-health-score-ai",
-    url: "https://github.com/riyanathariq/website-health-score-ai",
+    subdomain: "web-score.riyanathariq.space",
+    url: "https://web-score.riyanathariq.space",
     description:
       "AI-powered website analysis tool — paste any URL for health scores, tech detection, architecture estimation, and actionable recommendations.",
-    cta: "View on GitHub",
+    cta: "Open App",
     icon: "health",
     status: "live",
     accent: "from-sky-500/20 via-transparent to-transparent",
