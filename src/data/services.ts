@@ -23,10 +23,10 @@ export const services: Service[] = [
     subdomain: "tools.riyanathariq.space",
     url: "https://tools.riyanathariq.space",
     description:
-      "A collection of developer tools, utilities, and web applications that I build and maintain.",
+      "Browser-based developer utilities — encoding, crypto, JSON, regex, image tools, and more. Fully client-side.",
     cta: "Open Tools",
     icon: "tools",
-    status: "coming-soon",
+    status: "live",
     accent: "from-emerald-500/20 via-transparent to-transparent",
   },
 ];
