@@ -75,9 +75,6 @@ export function Footer() {
           © {year} {siteConfig.author} (Riyan · riyanathariq · riyanathrq). All
           rights reserved.
         </p>
-        <p className="text-pretty">
-          Built with {siteConfig.builtWith.join(" · ")}
-        </p>
       </div>
     </footer>
   );

@@ -8,7 +8,6 @@ export const siteConfig: SiteConfig = {
   description: seo.description,
   locale: "en_US",
   author: seo.primaryName,
-  builtWith: ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui", "Framer Motion"],
 };
 
 export const navItems: NavItem[] = [

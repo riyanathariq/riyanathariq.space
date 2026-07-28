@@ -79,5 +79,4 @@ export interface SiteConfig {
   description: string;
   locale: string;
   author: string;
-  builtWith: string[];
 }
