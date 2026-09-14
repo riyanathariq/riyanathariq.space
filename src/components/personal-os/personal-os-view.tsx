@@ -13,7 +13,6 @@ import {
   Wrench,
   X,
 } from "lucide-react";
-import Link from "next/link";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 
 import {
@@ -194,16 +193,10 @@ function OsWindow({
           ) : null}
           <motion.section
             key={id}
-            layout
-            layoutId={`os-window-${id}`}
-            initial={{ opacity: 0, scale: 0.92, y: 24 }}
-            animate={
-              maximized
-                ? { opacity: 1, scale: 1, y: 0 }
-                : { opacity: 1, scale: 1, y: 0 }
-            }
-            exit={{ opacity: 0, scale: 0.94, y: 40 }}
-            transition={{ type: "spring", stiffness: 320, damping: 28 }}
+            initial={{ opacity: 0, scale: 0.96, y: 16 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            exit={{ opacity: 0, scale: 0.98, y: 12 }}
+            transition={{ type: "spring", stiffness: 380, damping: 30 }}
             onMouseDown={onFocus}
             style={{ zIndex: maximized ? 56 : z }}
             className={cn(
@@ -228,15 +221,14 @@ function OsWindow({
                 </span>
               ) : null}
             </div>
-            <motion.div
-              layout
+            <div
               className={cn(
                 "flex-1 overflow-auto p-4 sm:p-5",
                 maximized && "p-5 sm:p-8",
               )}
             >
               {body}
-            </motion.div>
+            </div>
           </motion.section>
         </>
       ) : null}
@@ -327,9 +319,17 @@ export function PersonalOsView() {
   const [maximized, setMaximized] = useState<WindowId | null>(null);
 
   useEffect(() => {
+    const seen = sessionStorage.getItem("os-booted") === "1";
+    if (seen) {
+      setBoot("desktop");
+      return;
+    }
     setBoot("bios");
-    const t1 = window.setTimeout(() => setBoot("kernel"), 700);
-    const t2 = window.setTimeout(() => setBoot("desktop"), 3200);
+    const t1 = window.setTimeout(() => setBoot("kernel"), 400);
+    const t2 = window.setTimeout(() => {
+      setBoot("desktop");
+      sessionStorage.setItem("os-booted", "1");
+    }, 1800);
     return () => {
       window.clearTimeout(t1);
       window.clearTimeout(t2);
@@ -686,7 +686,9 @@ export function PersonalOsView() {
                       </p>
                       <a
                         href={s.url}
-                        className="mt-2 inline-block font-mono text-xs text-sky-300"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="mt-2 inline-block font-mono text-xs text-sky-300 hover:text-sky-200"
                       >
                         open {s.subdomain} →
                       </a>
@@ -757,13 +759,15 @@ export function PersonalOsView() {
                     {previewProfile.socials
                       .filter((s) => s.platform !== "email")
                       .map((s) => (
-                        <Link
+                        <a
                           key={s.platform}
                           href={s.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
                           className="text-zinc-400 hover:text-white"
                         >
                           {s.label} →
-                        </Link>
+                        </a>
                       ))}
                   </div>
                   {isMax ? (
